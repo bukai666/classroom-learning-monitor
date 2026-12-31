@@ -1,0 +1,40 @@
+app:
+  port: 8080
+  jwt_secret: "prose-dev-jwt-secret-change-me"
+  jwt_access_hours: 2
+  jwt_refresh_days: 7
+  upload_dir: "./uploads"
+  cors_origins:
+    - "http://localhost:5173"
+  sms_provider: "mock"
+  oauth_provider: "mock"
+  frontend_origin: "http://localhost:5173"
+
+# 填写微信开放平台 / QQ 互联后，绑定与登录会跳转官方扫码。
+# 网站应用回调需登记为 http://你的域名/api/v1/auth/oauth/{wechat|qq}/callback
+# 演示环境未填时，使用站内授权页，用微信号/QQ 号作为身份。
+oauth:
+  wechat:
+    app_id: ""
+    app_secret: ""
+    redirect_uri: ""
+  qq:
+    app_id: ""
+    app_secret: ""
+    redirect_uri: ""
+
+# 填写 SMTP 后，邮箱验证码会发到收件箱。留空则演示环境返回演示码。
+# 常见：QQ 邮箱 smtp.qq.com:465，授权码不是登录密码。
+smtp:
+  host: ""
+  port: 465
+  user: ""
+  password: ""
+  from: ""
+
+mysql:
+  host: 127.0.0.1
+  port: 3306
+  database: prose_class_monitor
+  user: ""       # 在此填写 MySQL 用户名
+  password: ""   # 在此填写 MySQL 密码

@@ -1,0 +1,29 @@
+# 依赖与构建产物
+node_modules/
+dist/
+dist-ssr/
+build/
+*.exe
+*.test
+*.out
+
+# 本地配置与密钥（跨目录匹配）
+config.yaml
+.env
+.env.*
+*.local
+*.pem
+*.key
+
+# 运行时上传、日志与抓包数据
+uploads/
+captures/
+*.log
+npm-debug.log*
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
